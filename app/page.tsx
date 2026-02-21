@@ -186,7 +186,7 @@ export default function Home() {
                     alt="Workbook"
                     width={1270}      // можно изменить под реальный размер
                     height={91}      // можно изменить под реальный размер
-                    className="rounded-xl w-[921px] md:w-[670px] max-w-none md:w-full md:block md:ml-[0%] ml-[-19%]"
+                    className="rounded-xl w-[921px] md:w-[670px] max-w-none md:w-full xl:w-[83%] md:block md:ml-[0%] ml-[-19%]"
                     priority          // чтобы грузилась быстрее
                   />
             </div>
